@@ -3,92 +3,511 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rumo ao US$ 1 Bilhão</title>
-<meta name="description" content="Plano de longo prazo: rotas mais prováveis, proteção para crises e saúde como restrição dura.">
+<title>Rumo ao US$ 1 Bilhão — Cauda Extrema, Esforço e Proteção</title>
+<meta name="description" content="Estudo e plano de longo prazo rumo a US$ 1 bilhão: rotas mais prováveis que dependem de esforço, calculadoras, mapa mental, proteção em crises, cuidados e checklist.">
 <style>
-:root{--bg:#0b0e13;--card:#141a24;--card2:#1a2231;--text:#eef2f7;--muted:#9fb0c3;--gold:#f5c542;--green:#35d07f;--red:#ff5a5a;--border:#263144}
+:root{--bg:#0a0d12;--bg2:#0f141d;--card:#141b27;--card2:#1a2334;--text:#eef2f8;--muted:#a7b6c9;--gold:#f5c542;--gold2:#ffdf8a;--green:#35d07f;--red:#ff6b6b;--blue:#5aa9ff;--border:#27344a;--radius:18px}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:radial-gradient(1000px 500px at 80% -10%,#2a2110 0,transparent 60%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55;padding:20px 16px 48px}
-.wrap{max-width:980px;margin:0 auto}
-header{text-align:center;padding:36px 10px 22px}
-.kicker{letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-size:.78rem;font-weight:700}
-h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.08;margin:10px 0}
-h1 span{color:var(--gold)}
-.sub{color:var(--muted);max-width:640px;margin:0 auto}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:22px}
-.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:18px;padding:20px}
-.card h2{font-size:1.15rem;margin-bottom:8px}
-.card p{color:var(--muted);font-size:.95rem}
-.tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#111;background:var(--gold);border-radius:999px;padding:3px 10px;margin-bottom:10px}
-.tag.green{background:var(--green)} .tag.red{background:var(--red);color:#fff}
-section{margin-top:30px}
-section>h2{font-size:1.4rem;margin-bottom:6px}
-section>.lead{color:var(--muted);margin-bottom:14px}
-ul.check{list-style:none;display:grid;gap:10px}
-ul.check li{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:13px 15px;display:flex;gap:12px;align-items:flex-start;cursor:pointer}
-ul.check input{width:20px;height:20px;accent-color:var(--gold);margin-top:2px;flex:none}
-ul.check li.done span{color:var(--muted);text-decoration:line-through}
-.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-a.site{display:block;text-decoration:none;color:var(--text);background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px}
-a.site:hover{border-color:var(--gold)}
-a.site b{display:block;font-size:1.05rem;margin-bottom:4px}
-a.site small{color:var(--muted)}
-.progress{height:12px;background:#0f141d;border:1px solid var(--border);border-radius:999px;overflow:hidden;margin-top:12px}
-.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--green));transition:width .3s}
-footer{text-align:center;color:var(--muted);margin-top:38px;font-size:.88rem}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(1100px 560px at 85% -10%,rgba(245,197,66,.16),transparent 60%),radial-gradient(900px 500px at -10% 20%,rgba(90,169,255,.10),transparent 55%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:var(--gold2)}
+.wrap{max-width:1020px;margin:0 auto;padding:0 16px 64px}
+nav{position:sticky;top:0;z-index:20;background:rgba(10,13,18,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+nav .inner{max-width:1020px;margin:0 auto;padding:10px 16px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+nav .inner::-webkit-scrollbar{display:none}
+nav a{flex:none;color:var(--muted);text-decoration:none;font-size:.86rem;font-weight:600;padding:7px 12px;border:1px solid var(--border);border-radius:999px;background:var(--bg2)}
+nav a:hover,nav a:focus{color:var(--text);border-color:var(--gold)}
+header.hero{text-align:center;padding:56px 8px 30px}
+.kicker{letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-size:.76rem;font-weight:800}
+h1{font-size:clamp(2.2rem,7vw,4rem);line-height:1.05;margin:14px 0}
+h1 .gold{color:var(--gold)}
+.sub{color:var(--muted);max-width:700px;margin:0 auto;font-size:1.05rem}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:30px;text-align:left}
+.pillar{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius);padding:18px}
+.pillar strong{display:block;margin-bottom:6px}
+.pillar p{color:var(--muted);font-size:.93rem}
+section{margin-top:52px;scroll-margin-top:76px}
+section>h2{font-size:clamp(1.5rem,4vw,2rem);line-height:1.2;margin-bottom:8px}
+.lead{color:var(--muted);max-width:780px;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius);padding:20px}
+.card h3{margin-bottom:8px;font-size:1.08rem}
+.card p,.card li{color:var(--muted);font-size:.95rem}
+.card ul{padding-left:18px;display:grid;gap:5px;margin-top:8px}
+.tag{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#141414;background:var(--gold);border-radius:999px;padding:3px 10px;margin-bottom:10px}
+.tag.green{background:var(--green)} .tag.blue{background:var(--blue);color:#0b1220} .tag.red{background:var(--red);color:#fff}
+.big{font-size:1.9rem;font-weight:800;color:var(--gold);line-height:1.15}
+.stat-label{color:var(--muted);font-size:.88rem}
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);background:var(--card)}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.93rem}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--border);vertical-align:top}
+th{color:var(--gold2);background:var(--bg2)}
+td{color:var(--muted)} td:first-child{color:var(--text);font-weight:600}
+tr:last-child td{border-bottom:none}
+.callout{border:1px solid rgba(245,197,66,.45);background:rgba(245,197,66,.07);border-radius:var(--radius);padding:18px 20px;margin-top:16px}
+.callout p{color:var(--muted)} .callout strong{color:var(--text)}
+/* Mapa mental */
+.mindmap{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:18px}
+.mm-root{text-align:center;font-weight:800;font-size:1.15rem;background:linear-gradient(180deg,#2a2110,#1c1708);border:1px solid rgba(245,197,66,.55);color:var(--gold2);border-radius:999px;padding:12px 18px;max-width:420px;margin:0 auto 16px}
+.mm-branch{border:1px solid var(--border);border-radius:14px;margin-top:10px;background:var(--bg2);overflow:hidden}
+.mm-toggle{width:100%;text-align:left;background:none;border:none;color:var(--text);font:inherit;font-weight:700;padding:14px 16px;cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.mm-toggle:hover,.mm-toggle:focus-visible{background:rgba(245,197,66,.06);outline:2px solid rgba(245,197,66,.5);outline-offset:-2px}
+.mm-toggle .chev{color:var(--gold);transition:transform .2s;flex:none}
+.mm-branch.open .mm-toggle .chev{transform:rotate(90deg)}
+.mm-body{display:none;padding:0 16px 14px}
+.mm-branch.open .mm-body{display:block}
+.mm-body ul{padding-left:18px;display:grid;gap:5px}
+.mm-body li{color:var(--muted);font-size:.94rem}
+.mm-body li strong{color:var(--text)}
+/* Calculadoras */
+.calc label{display:block;font-size:.85rem;color:var(--muted);font-weight:600;margin-top:12px}
+.calc input{width:100%;margin-top:5px;background:var(--bg);border:1px solid var(--border);border-radius:10px;color:var(--text);padding:11px 12px;font:inherit;font-size:1rem}
+.calc input:focus{outline:2px solid rgba(245,197,66,.6);border-color:var(--gold)}
+.result{margin-top:16px;background:rgba(53,208,127,.08);border:1px solid rgba(53,208,127,.4);border-radius:12px;padding:14px 16px}
+.result .value{font-size:1.35rem;font-weight:800;color:var(--green)}
+.result p{color:var(--muted);font-size:.9rem}
+.formula{font-size:.85rem;color:var(--muted);margin-top:10px;border-top:1px dashed var(--border);padding-top:10px}
+/* Rotas */
+.route-head{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;justify-content:space-between}
+.prob{font-weight:800;color:var(--gold);white-space:nowrap}
+/* Playbooks */
+details.play{background:var(--card);border:1px solid var(--border);border-radius:14px;margin-top:10px;overflow:hidden}
+details.play summary{cursor:pointer;font-weight:700;padding:15px 17px;list-style:none}
+details.play summary::-webkit-details-marker{display:none}
+details.play summary::after{content:"＋";float:right;color:var(--gold)}
+details.play[open] summary::after{content:"－"}
+details.play .play-body{padding:0 17px 16px;color:var(--muted);font-size:.94rem;display:grid;gap:7px}
+details.play .play-body strong{color:var(--text)}
+/* Checklist */
+.progress-shell{background:var(--bg2);border:1px solid var(--border);border-radius:999px;height:16px;overflow:hidden;margin:14px 0 6px}
+.progress-bar{height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--green));transition:width .3s}
+ul.check{list-style:none;display:grid;gap:10px;margin-top:14px}
+ul.check li{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:13px 15px;display:flex;gap:12px;align-items:flex-start}
+ul.check input{width:21px;height:21px;accent-color:var(--gold);margin-top:2px;flex:none;cursor:pointer}
+ul.check label{cursor:pointer;color:var(--text);font-size:.96rem}
+ul.check li.done label{color:var(--muted);text-decoration:line-through}
+.phase{margin-top:26px}
+.phase h3{font-size:1.2rem}
+.phase p{color:var(--muted)}
+.sites{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.site-card{display:block;text-decoration:none;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius);padding:18px}
+.site-card:hover,.site-card:focus{border-color:var(--gold)}
+.site-card strong{color:var(--text);display:block;margin-bottom:5px}
+.site-card span{color:var(--muted);font-size:.92rem}
+footer{margin-top:56px;border-top:1px solid var(--border);padding-top:22px;color:var(--muted);font-size:.9rem;display:grid;gap:10px}
+@media (max-width:560px){header.hero{padding-top:38px}.card,.pillar{padding:16px}th,td{padding:10px}}
 </style>
 </head>
 <body>
+<nav aria-label="Navegação do site"><div class="inner">
+<a href="#mapa">Mapa mental</a><a href="#historia">História</a><a href="#mercado">Mercado</a><a href="#calculadoras">Calculadoras</a><a href="#rotas">Rotas</a><a href="#idade">Idade</a><a href="#protecao">Proteção</a><a href="#cuidados">Cuidados</a><a href="#plano">Plano</a><a href="#sites">Meus sites</a><a href="#fontes">Fontes</a>
+</div></nav>
 <div class="wrap">
-<header>
-<div class="kicker">Cauda extrema · Cenário otimista</div>
-<h1>Rumo ao <span>US$ 1 Bilhão</span></h1>
-<p class="sub">Não é sobre salário. É sobre equity: construir ou entrar cedo em algo que possa valer bilhões — pelas rotas mais prováveis, que dependem do meu esforço e dedicação.</p>
+<header class="hero">
+<p class="kicker">Cauda extrema · Cenário otimista · Esforço que depende de mim</p>
+<h1>Rumo ao <span class="gold">US$ 1 Bilhão</span></h1>
+<p class="sub">O plano de longo prazo de um jovem de 22 anos começando a carreira comercial em investimentos no Brasil: mirar a cauda extrema com as rotas mais prováveis, construídas com esforço e dedicação — sem destruir a saúde e com proteção para atravessar crises.</p>
+<div class="pillars">
+<div class="pillar"><strong>🎯 Cauda extrema, cenário otimista</strong><p>Mirar empresa de US$ 10–20 bilhões, reter 10–20% de participação e receita em dólar. O otimismo está na mira e na dedicação; os números de probabilidade continuam honestos.</p></div>
+<div class="pillar"><strong>💪 Só o que depende de esforço</strong><p>Habilidade comercial, distribuição, produto, audiência, rede e consistência por anos. Nada de depender de sorte, capital dos outros ou timing perfeito.</p></div>
+<div class="pillar"><strong>🛡️ Proteção em crises</strong><p>Trabalhar o dobro na preparação: buffers, reserva, plano B e playbooks prontos para vencer os momentos desafiadores sem sair do jogo.</p></div>
+<div class="pillar"><strong>❤️ Saúde é restrição dura</strong><p>Ambição sem autodestruição. Se uma rota só fecha a conta destruindo a saúde, ela está fora — mesmo que a probabilidade no papel seja maior.</p></div>
+</div>
 </header>
-<section>
-<h2>As rotas mais prováveis</h2>
-<p class="lead">Só rotas que dependem de trabalho, habilidade e consistência — não de sorte nem de capital alheio.</p>
+
+<section id="mapa">
+<h2>🧠 Mapa mental</h2>
+<p class="lead">Clique em cada ramo para expandir ou recolher. É o plano inteiro numa tela: meta, rotas, habilidades, proteção, cuidados, tempo e a matemática do equity.</p>
+<div class="mindmap">
+<div class="mm-root">US$ 1 BILHÃO PESSOAL</div>
+<div class="mm-branch open"><button class="mm-toggle" aria-expanded="true">🎯 Meta <span class="chev">▶</span></button><div class="mm-body"><ul>
+<li><strong>US$ 1 bilhão pessoal</strong>, não da empresa: participação × valuation.</li>
+<li>Mirar <strong>empresa de US$ 10–20 bi</strong> retendo <strong>10–20%</strong>.</li>
+<li>Receita em <strong>dólar</strong> desde cedo; mercado global, não só Brasil.</li>
+<li>Idade-alvo otimista: <strong>35–45 anos</strong>, com liquidez e descanso em seguida.</li>
+</ul></div></div>
+<div class="mm-branch"><button class="mm-toggle" aria-expanded="false">🛣️ Rotas mais prováveis <span class="chev">▶</span></button><div class="mm-body"><ul>
+<li><strong>1. Sócio operacional/cofundador comercial</strong> em IA/fintech/B2B global com tração.</li>
+<li><strong>2. Fundar SaaS/IA B2B em dólar</strong> com diluição controlada.</li>
+<li><strong>3. Marca/creator-brand</strong> com audiência e recompra comprovadas.</li>
+<li><strong>4. Search fund/roll-up</strong> em 2 ciclos, reciclando capital.</li>
+<li>Carreira comercial em investimentos = <strong>motor de renda e escola</strong>, fora das rotas ao bilhão.</li>
+</ul></div></div>
+<div class="mm-branch"><button class="mm-toggle" aria-expanded="false">🧰 Habilidades que dependem de mim <span class="chev">▶</span></button><div class="mm-body"><ul>
+<li><strong>Inglês fluente de negócio</strong> — porta para cliente, sócio e capital global.</li>
+<li><strong>Vendas B2B e distribuição</strong> — a habilidade que vira equity.</li>
+<li><strong>Produto e tecnologia</strong> suficientes para liderar e iterar rápido.</li>
+<li><strong>Audiência própria</strong> — distribuição sem depender de mídia paga.</li>
+<li><strong>Rede</strong> com fundadores, operadores e investidores.</li>
+</ul></div></div>
+<div class="mm-branch"><button class="mm-toggle" aria-expanded="false">🛡️ Proteção <span class="chev">▶</span></button><div class="mm-body"><ul>
+<li>Reserva pessoal de <strong>3–6 meses</strong>, depois 12; caixa da empresa de 12–18 meses.</li>
+<li>Nunca depender de <strong>uma renda, um cliente ou um canal</strong> só.</li>
+<li>Playbooks de crise com ações de <strong>7/30/90 dias</strong>.</li>
+<li>Compliance sempre: nenhum atalho vale a carreira.</li>
+</ul></div></div>
+<div class="mm-branch"><button class="mm-toggle" aria-expanded="false">❤️ Saúde e cuidados <span class="chev">▶</span></button><div class="mm-body"><ul>
+<li>Sono protegido, treino regular, check-up anual.</li>
+<li>Dia off semanal, férias de verdade, aproveitar a juventude.</li>
+<li>Sinais de alerta com regra de reduzir carga.</li>
+<li>Descansar por degraus de patrimônio, sem esperar o bilhão.</li>
+</ul></div></div>
+<div class="mm-branch"><button class="mm-toggle" aria-expanded="false">⏳ Idade e tempo <span class="chev">▶</span></button><div class="mm-body"><ul>
+<li>Mediana condicional de cruzar US$ 1 bi no papel: <strong>42–45 anos</strong>.</li>
+<li>Liquidez de verdade: <strong>45–48</strong>; janela mais plausível <strong>40–50</strong>.</li>
+<li>Começar aos 22 é a vantagem: cada 5 anos de atraso desliza a janela.</li>
+</ul></div></div>
+<div class="mm-branch"><button class="mm-toggle" aria-expanded="false">💰 Dinheiro e equity <span class="chev">▶</span></button><div class="mm-body"><ul>
+<li>Salário + aporte <strong>não chega</strong>: é preciso ser dono de fatia de empresa gigante.</li>
+<li><strong>10% de US$ 10 bi = US$ 1 bi</strong>; 20% de US$ 5 bi = US$ 1 bi.</li>
+<li>Diluição corrói: segurar participação é tão importante quanto crescer.</li>
+<li>Equity &gt; salário, &gt; taxa sobre dinheiro dos outros.</li>
+</ul></div></div>
+</div>
+</section>
+
+<section id="historia">
+<h2>📚 História dos bilionários em dólar</h2>
+<p class="lead">Antes de mirar a cauda, olhar quem já chegou lá — com denominadores, não só com histórias bonitas.</p>
 <div class="grid">
-<article class="card"><span class="tag">Rota 1</span><h2>Sócio operacional / cofundador comercial</h2><p>Entrar cedo como sócio comercial em empresa de IA, fintech ou B2B global. Vendas e distribuição são a alavanca: quem traz receita em dólar ganha equity.</p></article>
-<article class="card"><span class="tag">Rota 2</span><h2>Fundar SaaS / IA em dólar</h2><p>Produto digital global, receita recorrente em dólar, margem alta e escala sem depender de geografia. Começar nicho, dominar, expandir.</p></article>
-<article class="card"><span class="tag">Rota 3</span><h2>Marca / creator-brand</h2><p>Audiência que vira empresa: conteúdo, comunidade e produtos próprios. Marca forte reduz custo de aquisição de tudo que vier depois.</p></article>
-<article class="card"><span class="tag">Rota 4</span><h2>Search fund / roll-up</h2><p>Comprar, operar e consolidar empresas boas e mal geridas, profissionalizando a operação e multiplicando valor ao longo dos anos.</p></article>
+<div class="card"><p class="big">3.428</p><p class="stat-label">bilionários em dólar no mundo (Forbes 2026), riqueza combinada na casa dos US$ 20 trilhões.</p></div>
+<div class="card"><p class="big">~67%</p><p class="stat-label">são <em>self-made</em>: construíram a fortuna, não herdaram. É a maioria — mas de um grupo minúsculo.</p></div>
+<div class="card"><p class="big">~65 anos</p><p class="stat-label">idade média do estoque de bilionários. Não é idade de chegada: é quem chegou e continuou compondo por décadas.</p></div>
+<div class="card"><p class="big">~70</p><p class="stat-label">brasileiros na lista global em dólar. Bilionário em reais são centenas; em dólar, o funil aperta muito.</p></div>
 </div>
+<div class="grid" style="margin-top:16px">
+<div class="card"><span class="tag">Setores</span><h3>Onde as fortunas nascem</h3><p>Finanças/investimentos, manufatura e tecnologia lideram em número de bilionários; tecnologia lidera em riqueza agregada. O padrão comum não é o setor — é <strong>ser dono</strong> de algo que escala sem depender do próprio tempo.</p></div>
+<div class="card"><span class="tag green">A lição central</span><h3>Equity &gt; salário</h3><p>Nenhum salário, por maior que seja, compõe até US$ 1 bilhão em uma vida de trabalho. Quem chega lá detém uma fatia relevante de uma empresa que ficou gigante — e segurou essa fatia durante o crescimento.</p></div>
+<div class="card"><span class="tag blue">Casos</span><h3>Distribuição + participação alta</h3><ul>
+<li><strong>Gymshark:</strong> fundador começou aos 19 anos e em cerca de 8 anos detinha ~70% de uma empresa avaliada acima de £1 bilhão.</li>
+<li><strong>Spanx:</strong> construída com US$ 5 mil, 100% da fundadora por cerca de 21 anos, valuation de US$ 1,2 bilhão.</li>
+<li><strong>Fundadores de tecnologia:</strong> o padrão é começar cedo, vender para o mundo inteiro em dólar e diluir o mínimo possível.</li>
+</ul></div>
+</div>
+<div class="callout"><p><strong>Leitura honesta:</strong> uma coorte brasileira inteira de jovens de 22 anos produz algo como 0,5 a 1,5 bilionários em dólar <em>self-made</em> até os 50. É cauda extrema de verdade — e é exatamente por isso que o plano mira a cauda com as rotas de maior probabilidade, sem fingir garantia.</p></div>
 </section>
-<section>
-<h2>Camada de proteção</h2>
-<p class="lead">Trabalhar o dobro na preparação para atravessar crises e vencê-las — sem autodestruição.</p>
+
+<section id="mercado">
+<h2>🌍 Mercado nacional e global: onde está a cauda</h2>
+<p class="lead">O Brasil forma talento comercial e técnico de elite, mas o mercado que paga em dólar e escala para bilhões está fora. A estratégia é usar o Brasil como base e o mundo como mercado.</p>
 <div class="grid">
-<article class="card"><span class="tag green">Buffer</span><h2>Reserva e caixa</h2><p>Reserva de emergência cheia antes de arriscar alto. Caixa compra tempo, e tempo compra boas decisões.</p></article>
-<article class="card"><span class="tag green">Contingência</span><h2>Plano B sempre pronto</h2><p>Renda base sólida, habilidades vendáveis e rede de contatos ativa. Se uma rota fechar, outra já está aquecida.</p></article>
-<article class="card"><span class="tag red">Restrição dura</span><h2>Saúde não é variável de troca</h2><p>Sono, treino e mente em ordem são pré-requisito do plano, não prêmio depois dele. Ambição sem autodestruição.</p></article>
+<div class="card"><span class="tag">IA aplicada</span><h3>Software que vende resultado</h3><p>Empresas de IA vendendo para outras empresas (B2B) crescem com margem de software e receita recorrente. Quem domina distribuição nesse mercado vira sócio, não funcionário.</p></div>
+<div class="card"><span class="tag">Fintech / B2B global</span><h3>Infraestrutura para empresas</h3><p>Pagamentos, crédito, compliance e operações para empresas que atuam em vários países: ticket alto, contrato longo, receita em dólar.</p></div>
+<div class="card"><span class="tag green">Receita em dólar</span><h3>Blindagem cambial natural</h3><p>Cobrar em dólar desde o primeiro cliente protege do câmbio, amplia o mercado endereçável e coloca a empresa na prateleira dos valuations globais.</p></div>
+<div class="card"><span class="tag blue">Distribuição</span><h3>O gargalo que vira equity</h3><p>Produto bom sem distribuição morre. Quem traz cliente de forma repetível é a peça que fundadores técnicos procuram — e pagam com participação.</p></div>
 </div>
 </section>
-<section>
-<h2>Checklist de execução</h2>
-<p class="lead">Marque conforme avançar — fica salvo neste navegador.</p>
-<div class="progress" aria-hidden="true"><i id="bar"></i></div>
-<p class="lead" id="count" style="margin-top:8px"></p>
-<ul class="check" id="list"></ul>
-</section>
-<section>
-<h2>Meus sites</h2>
-<p class="lead">O ecossistema completo, um toque de distância.</p>
-<div class="links">
-<a class="site" href="https://kauesn.github.io/evolucao-estudos/"><b>📚 NSL — Never Stop Learning</b><small>Estudos e evolução diária</small></a>
-<a class="site" href="https://kauesn.github.io/kaizen-level-up/"><b>🎯 Kaizen Level-Up</b><small>Metas, finanças e melhoria contínua</small></a>
-<a class="site" href="https://muse.ai/s/meus-sites-acesso-rapido-xjxc6xx9xomnozl/stlArFunmQuXe0J5k9unRfFitoAM6_WMMFezQJWTeEQ"><b>🧭 Meus Sites</b><small>Acesso rápido a tudo</small></a>
+
+<section id="calculadoras">
+<h2>🧮 Calculadoras</h2>
+<p class="lead">Edite os números e veja a matemática sem economês. Premissas visíveis em cada conta — mude as premissas, não a realidade.</p>
+<div class="grid">
+<div class="card calc"><span class="tag">Aporte</span><h3>Quanto guardar por mês?</h3>
+<label>Idade atual <input id="ap-idade" type="number" value="22" min="15" max="70"></label>
+<label>Idade da meta <input id="ap-meta" type="number" value="45" min="20" max="90"></label>
+<label>Retorno real ao ano (%) <input id="ap-retorno" type="number" value="10" step="0.5"></label>
+<label>Meta (US$ bilhões) <input id="ap-valor" type="number" value="1" step="0.1"></label>
+<label>Câmbio (R$ por US$) <input id="ap-cambio" type="number" value="5.79" step="0.01"></label>
+<div class="result"><p>Aporte mensal necessário</p><p class="value" id="ap-resultado">—</p><p id="ap-detalhe"></p></div>
+<p class="formula">Fórmula: aporte = meta × r ÷ [(1+r)<sup>n</sup> − 1], com r = retorno mensal equivalente e n = meses até a meta. Mostra por que salário + aporte não chega: é preciso equity.</p></div>
+
+<div class="card calc"><span class="tag green">Equity</span><h3>Participação × valuation</h3>
+<label>Sua participação na empresa (%) <input id="eq-part" type="number" value="20" min="1" max="100"></label>
+<label>Múltiplo de ARR para valuation (x) <input id="eq-mult" type="number" value="8" min="1" max="30"></label>
+<div class="result"><p>Valuation necessário para você ter US$ 1 bi</p><p class="value" id="eq-resultado">—</p><p id="eq-detalhe"></p></div>
+<p class="formula">Valuation = US$ 1 bi ÷ participação. ARR necessário = valuation ÷ múltiplo. Referências: 10% → US$ 10 bi · 20% → US$ 5 bi · 30% → US$ 3,33 bi · 50% → US$ 2 bi.</p></div>
+
+<div class="card calc"><span class="tag blue">Clientes</span><h3>ARR e clientes por ticket</h3>
+<label>ARR alvo (US$ milhões/ano) <input id="cl-arr" type="number" value="333" min="1"></label>
+<label>Ticket mensal por cliente (R$) <input id="cl-ticket" type="number" value="999" min="1"></label>
+<label>Câmbio (R$ por US$) <input id="cl-cambio" type="number" value="5.79" step="0.01"></label>
+<div class="result"><p>Clientes pagantes necessários</p><p class="value" id="cl-resultado">—</p><p id="cl-detalhe"></p></div>
+<p class="formula">Clientes = ARR em R$ ÷ (ticket × 12). Ticket maior = menos clientes para o mesmo ARR. É por isso que B2B com ticket alto é a rota: 16 mil clientes a R$ 9.999/mês valem o mesmo que 537 mil a R$ 299/mês.</p></div>
+
+<div class="card calc"><span class="tag">Crescimento</span><h3>Tempo até o ARR alvo</h3>
+<label>MRR atual (R$ mil/mês) <input id="gr-mrr" type="number" value="100" min="1"></label>
+<label>Crescimento ao ano (%) <input id="gr-taxa" type="number" value="100" min="1"></label>
+<label>ARR alvo (US$ milhões/ano) <input id="gr-arr" type="number" value="333" min="1"></label>
+<label>Câmbio (R$ por US$) <input id="gr-cambio" type="number" value="5.79" step="0.01"></label>
+<div class="result"><p>Anos até atingir o ARR alvo</p><p class="value" id="gr-resultado">—</p><p id="gr-detalhe"></p></div>
+<p class="formula">Anos = ln(MRR alvo ÷ MRR atual) ÷ ln(1 + crescimento). Crescimento composto é o motor: dobrar todo ano por uma década transforma empresa pequena em gigante — se o churn deixar.</p></div>
 </div>
 </section>
-<footer>Força sem agressividade · Ambição sem autodestruição · Disciplina sem crueldade consigo mesmo</footer>
+
+<section id="rotas">
+<h2>🛣️ Rotas mais prováveis</h2>
+<p class="lead">Ordenadas por probabilidade × controlabilidade pelo esforço. As probabilidades são estimativas ilustrativas de ordem de grandeza até os 50 anos, calibradas por base rates — nenhuma rota garante nada, e nenhuma passa de ~0,1%. A carreira comercial em investimentos fica fora da lista: é o motor de renda, reputação e escola nos primeiros anos, não a rota ao bilhão.</p>
+<div class="grid">
+<div class="card"><div class="route-head"><h3>1. Sócio operacional / cofundador comercial</h3><span class="prob">0,01–0,10%</span></div>
+<p>Entrar como sócio que traz distribuição numa empresa global de IA/fintech/B2B já com tração, negociando 5–20% de equity. A maior probabilidade das rotas — e a que mais usa força comercial.</p>
+<ul>
+<li><strong>Depende do meu esforço:</strong> virar vendedor/distribuidor excepcional, inglês fluente, rede com fundadores, negociar participação.</li>
+<li><strong>Metas mensuráveis:</strong> inglês de negócio em 24 meses; 2 conversas com fundadores por semana; pipeline de empresas-alvo mapeado.</li>
+<li><strong>Matemática:</strong> 10% de empresa de US$ 10 bi = US$ 1 bi. Funcionário inicial comum recebe ~0,2–2% e dilui — sócio é outro jogo.</li>
+<li><strong>Primeiro teste barato:</strong> vender algo para empresas de fora como consultor/parceiro e medir conversão real.</li>
+<li><strong>Riscos:</strong> escolher a empresa errada, equity sem liquidez, depender de sócio técnico.</li>
+</ul></div>
+<div class="card"><div class="route-head"><h3>2. Fundar SaaS / IA B2B em dólar</h3><span class="prob">0,005–0,06%</span></div>
+<p>Software por assinatura para empresas, cobrado em dólar, com diluição controlada. Máximo controle: ninguém precisa te escolher.</p>
+<ul>
+<li><strong>Depende do meu esforço:</strong> escolher problema caro, falar com clientes toda semana, iterar produto, vender em dólar.</li>
+<li><strong>Metas mensuráveis:</strong> 10 entrevistas com clientes/semana na fase de descoberta; primeiro cliente pagante em dólar; churn sob controle.</li>
+<li><strong>Matemática:</strong> com 30% da empresa e múltiplo de 8–12x ARR, precisa de ARR de ~US$ 278–417 milhões/ano.</li>
+<li><strong>Primeiro teste barato:</strong> landing page + pré-venda antes de construir; se ninguém paga, pivota o problema.</li>
+<li><strong>Riscos:</strong> diluição nas rodadas (fundadores ficam com ~16% após Série C, ~10–11% após D, dados Carta), churn, concorrência global.</li>
+</ul></div>
+<div class="card"><div class="route-head"><h3>3. Marca / creator-brand</h3><span class="prob">0,004–0,05%</span></div>
+<p>Audiência própria virando produto de margem alta e recompra, sem diluir cedo. Gymshark e Spanx são o molde: distribuição construída, participação alta.</p>
+<ul>
+<li><strong>Depende do meu esforço:</strong> conteúdo consistente por anos, audiência fiel, produto que as pessoas recompram.</li>
+<li><strong>Metas mensuráveis:</strong> cadência de publicação sustentável; taxa de recompra comprovada antes de escalar.</li>
+<li><strong>Matemática:</strong> manter 50–70% de uma marca de US$ 1,5–2 bi fecha a conta — sem precisar de unicórnio de US$ 10 bi.</li>
+<li><strong>Primeiro teste barato:</strong> lote pequeno vendido para a própria audiência; medir recompra em 90 dias.</li>
+<li><strong>Riscos:</strong> hit-driven, estoque, mídia paga cara, depender de plataforma.</li>
+</ul></div>
+<div class="card"><div class="route-head"><h3>4. Search fund / roll-up em 2 ciclos</h3><span class="prob">0,002–0,02%</span></div>
+<p>Comprar empresas de setor fragmentado, consolidar e vender a plataforma; reciclar o capital num segundo ciclo maior. A melhor rota para R$ 30–100 milhões, com saúde e reversibilidade.</p>
+<ul>
+<li><strong>Depende do meu esforço:</strong> garimpar empresa, operar bem, consolidar com disciplina.</li>
+<li><strong>Metas mensuráveis:</strong> tese de setor escrita; 100 empresas mapeadas; rede de investidores e bancos construída.</li>
+<li><strong>Matemática:</strong> nos dados de Stanford, 58% dos search funds compram uma empresa (preço mediano ~US$ 16 mi) e ~22% dos CEOs que saíram realizaram US$ 10 mi+ de equity.</li>
+<li><strong>Primeiro teste barato:</strong> mapear um setor fragmentado e conversar com 20 donos antes de captar qualquer real.</li>
+<li><strong>Riscos:</strong> acesso a capital, dívida mal estruturada, operação pesada.</li>
+</ul></div>
+</div>
+<div class="callout"><p><strong>Segunda linha:</strong> marketplace/plataforma e cripto/infra digital têm teto alto, mas dependem mais de capital, timing e efeito de rede do que de esforço direto — ficam como menção, não como plano. <strong>O que aumenta a chance de verdade é a sequência:</strong> renda e reputação primeiro, uma aposta de cauda por vez, audiência própria servindo a todas, pivô baseado em evidência.</p></div>
+</section>
+
+<section id="idade">
+<h2>⏳ Idade: quando é plausível chegar — e descansar</h2>
+<p class="lead">Condicional a conseguir, a distribuição de chegada é bem mais jovem do que a idade média do estoque de bilionários sugere.</p>
+<div class="table-wrap"><table>
+<tr><th>Faixa de idade</th><th>Parcela dos casos de sucesso</th><th>Leitura</th></tr>
+<tr><td>Antes dos 35</td><td>8–15%</td><td>Exceção: empresa foguete ou marca viral com participação alta.</td></tr>
+<tr><td>35–39</td><td>20–30%</td><td>Alvo otimista deste plano: 35–45 anos.</td></tr>
+<tr><td>40–44</td><td>30–40%</td><td>Centro da distribuição. Mediana no papel: 42–45.</td></tr>
+<tr><td>45–50</td><td>25–35%</td><td>Liquidez de verdade costuma vir aos 45–48.</td></tr>
+</table></div>
+<div class="grid" style="margin-top:16px">
+<div class="card"><span class="tag green">Degrau 1</span><h3>R$ 10 milhões</h3><p>Liberdade inicial: escolher onde trabalhar, dizer não, respirar. Não precisa esperar o bilhão para viver melhor.</p></div>
+<div class="card"><span class="tag green">Degrau 2</span><h3>R$ 50–100 milhões</h3><p>Desacelerar de verdade: viver de renda com folga, trabalhar por escolha, família e saúde no centro.</p></div>
+<div class="card"><span class="tag">Meta</span><h3>US$ 1 bilhão</h3><p>Vender parte, diversificar, sabático de 1–2 anos. Chegar inteiro vale mais que chegar dois anos antes destruído.</p></div>
+</div>
+</section>
+
+<section id="protecao">
+<h2>🛡️ Proteção: vencer as crises</h2>
+<p class="lead">Trabalhar o dobro na preparação para se organizar em crises e momentos desafiadores — e vencê-los. Dobro de margem de segurança nos tempos bons, não dobro de horas até adoecer.</p>
+<div class="grid">
+<div class="card"><span class="tag">Buffers</span><h3>Caixa é oxigênio</h3><ul><li>Mini-reserva primeiro, depois 3–6 meses de custo de vida, depois 12.</li><li>Na empresa: 12–18 meses de caixa.</li><li>Dívida sob controle, sem alavancagem frágil.</li></ul></div>
+<div class="card"><span class="tag green">Anti-dependência</span><h3>Nunca um ponto único de falha</h3><ul><li>Não depender de uma renda, um cliente ou um canal só.</li><li>Habilidades transferíveis + inglês = empregabilidade global.</li><li>Rede de mentores, fundadores e clientes que confiam.</li></ul></div>
+<div class="card"><span class="tag blue">Reputação</span><h3>Compliance sempre</h3><p>Nenhum atalho vale arriscar a carreira. Reputação é o ativo que atravessa todas as crises e abre a próxima porta.</p></div>
+</div>
+<h3 style="margin-top:26px">Playbooks de crise — clique para abrir</h3>
+<details class="play"><summary>Perder o emprego</summary><div class="play-body">
+<p><strong>Sinal de alerta:</strong> cortes no setor, empresa encolhendo, performance questionada.</p>
+<p><strong>7 dias:</strong> cortar gasto não essencial, ativar reserva, avisar a rede que está disponível.</p>
+<p><strong>30 dias:</strong> pipeline de entrevistas e freelas; usar a habilidade comercial para gerar renda ponte.</p>
+<p><strong>90 dias:</strong> recolocado ou com renda própria equivalente; revisar o que a crise ensinou e reforçar o buffer.</p></div></details>
+<details class="play"><summary>Empresa 2 anos sem crescer</summary><div class="play-body">
+<p><strong>Sinal de alerta:</strong> MRR flat por 2 trimestres, churn comendo as vendas novas.</p>
+<p><strong>7 dias:</strong> conversar com os 10 clientes que mais pagam e os 10 que cancelaram.</p>
+<p><strong>30 dias:</strong> decidir com dados: pivotar problema, nicho ou canal — ou encerrar e preservar caixa e energia.</p>
+<p><strong>90 dias:</strong> nova aposta validada com pré-venda, ou retorno estratégico à renda principal sem vergonha.</p></div></details>
+<details class="play"><summary>Sócio saindo</summary><div class="play-body">
+<p><strong>Sinal de alerta:</strong> desalinhamento de ambição, ritmo ou valores aparecendo nas decisões.</p>
+<p><strong>7 dias:</strong> conversa franca e documentada; revisar acordo de sócios, vesting e propriedade intelectual.</p>
+<p><strong>30 dias:</strong> transição combinada, clientes e time comunicados com transparência.</p>
+<p><strong>90 dias:</strong> estrutura nova funcionando; lição registrada para o próximo acordo ser melhor.</p></div></details>
+<details class="play"><summary>Cliente-âncora cancelando</summary><div class="play-body">
+<p><strong>Sinal de alerta:</strong> um cliente acima de 25% da receita, uso caindo, champion saindo da empresa dele.</p>
+<p><strong>7 dias:</strong> entender o motivo real e tentar salvar com plano concreto.</p>
+<p><strong>30 dias:</strong> acelerar pipeline para repor a receita; cortar custo variável na mesma proporção.</p>
+<p><strong>90 dias:</strong> nenhum cliente acima de 15% da receita — regra nova permanente.</p></div></details>
+<details class="play"><summary>Crise econômica / cambial</summary><div class="play-body">
+<p><strong>Sinal de alerta:</strong> câmbio disparando, crédito fechando, clientes cortando orçamento.</p>
+<p><strong>7 dias:</strong> proteger caixa, renegociar prazos, pausar gasto adiável.</p>
+<p><strong>30 dias:</strong> receita em dólar vira escudo; ajustar preço e oferta para o novo cenário.</p>
+<p><strong>90 dias:</strong> comprar oportunidade barata (talento, mídia, empresa) enquanto os outros recuam — quem tem caixa, avança na crise.</p></div></details>
+<details class="play"><summary>Burnout / saúde cobrando</summary><div class="play-body">
+<p><strong>Sinal de alerta:</strong> sono quebrado por semanas, irritabilidade, corpo dando sinais, prazer sumindo de tudo.</p>
+<p><strong>7 dias:</strong> reduzir carga de verdade, sono e treino como prioridade, avaliação médica.</p>
+<p><strong>30 dias:</strong> redesenhar a rotina com teto de horas e dia off inegociável.</p>
+<p><strong>90 dias:</strong> voltar a atacar em ritmo sustentável. Quebrar zera a cauda; desacelerar só atrasa um pouco.</p></div></details>
+</section>
+
+<section id="cuidados">
+<h2>❤️ Cuidados: ambição sem autodestruição</h2>
+<p class="lead">Organizar-se também para tirar um pouco o pé do acelerador, descansar e aproveitar a juventude. O plano é de décadas: quem chega inteiro, aproveita.</p>
+<div class="grid">
+<div class="card"><span class="tag green">Sono</span><h3>A base de tudo</h3><p>Telas fora cedo, horário consistente de dormir e acordar. Sono é onde memória, humor e decisão se reparam — é ferramenta de performance, não luxo.</p></div>
+<div class="card"><span class="tag green">Corpo</span><h3>Treino regular</h3><p>Musculação e cardio toda semana, check-up anual, orçamento de saúde dentro do dinheiro que não é poupado.</p></div>
+<div class="card"><span class="tag blue">Descanso</span><h3>Dia off e férias</h3><p>Um dia off por semana, férias de verdade todo ano e semanas de desaceleração depois de marcos grandes. Descanso planejado custa pouco; colapso custa anos.</p></div>
+<div class="card"><span class="tag blue">Juventude</span><h3>Viver no caminho</h3><p>Família, amigos, fé, música, esporte e experiências entram no orçamento e na agenda — não são recompensa para depois do bilhão.</p></div>
+<div class="card"><span class="tag red">Sinais de alerta</span><h3>Semáforo pessoal</h3><ul><li><strong>Verde:</strong> energia, sono e humor estáveis.</li><li><strong>Amarelo:</strong> cansaço acumulado, irritação, sono ruim — reduzir carga na semana.</li><li><strong>Vermelho:</strong> sintomas físicos, apatia, vontade de largar tudo — parar, cuidar, buscar ajuda profissional.</li></ul></div>
+<div class="card"><span class="tag">Regra de veto</span><h3>Saúde não é variável de troca</h3><p>Se uma rota só fecha a conta destruindo a saúde, ela está fora. Ritmo sustentável pode atrasar a chegada em 1–2 anos, mas aumenta a chance de completar o percurso.</p></div>
+</div>
+</section>
+
+<section id="plano">
+<h2>🗓️ Plano por fases + checklist</h2>
+<p class="lead">Marque o que for concluindo — fica salvo neste navegador. Revisão trimestral: esforço, números, saúde e riscos.</p>
+<div class="progress-shell" role="progressbar" aria-label="Progresso do checklist" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-shell"><div class="progress-bar" id="progress-bar"></div></div>
+<p class="stat-label" id="progress-text">0% concluído</p>
+
+<div class="phase"><h3>Fase 1 — 22 a 28: escola, renda e testes baratos</h3>
+<p>Carreira comercial como motor de renda e reputação; inglês; reserva; primeiros testes de produto e audiência sem largar a renda.</p>
+<ul class="check">
+<li><input type="checkbox" id="c1"><label for="c1">Inglês de negócio em andamento com meta semanal de estudo e conversação</label></li>
+<li><input type="checkbox" id="c2"><label for="c2">Mini-reserva formada e dívidas sob controle</label></li>
+<li><input type="checkbox" id="c3"><label for="c3">Excelência comercial comprovada: metas batidas e reputação construída</label></li>
+<li><input type="checkbox" id="c4"><label for="c4">Audiência própria sendo construída com cadência sustentável</label></li>
+<li><input type="checkbox" id="c5"><label for="c5">10 entrevistas com clientes potenciais por semana na fase de descoberta</label></li>
+<li><input type="checkbox" id="c6"><label for="c6">Primeiro teste pago: pré-venda, lote pequeno ou serviço para empresa de fora</label></li>
+<li><input type="checkbox" id="c7"><label for="c7">Rede: conversas regulares com fundadores e operadores</label></li>
+<li><input type="checkbox" id="c8"><label for="c8">Rotina de sono, treino e dia off funcionando</label></li>
+</ul></div>
+
+<div class="phase"><h3>Fase 2 — 28 a 38: uma aposta principal</h3>
+<p>Escolher a rota com evidência mais forte e atacar com critério de abandono definido antes de começar.</p>
+<ul class="check">
+<li><input type="checkbox" id="c9"><label for="c9">Rota principal escolhida com base em evidência, não em empolgação</label></li>
+<li><input type="checkbox" id="c10"><label for="c10">Critério de matar/pivotar/dobrar escrito e revisado a cada trimestre</label></li>
+<li><input type="checkbox" id="c11"><label for="c11">Receita em dólar ou participação negociada em empresa com tração</label></li>
+<li><input type="checkbox" id="c12"><label for="c12">Diluição sob controle: participação defendida em cada rodada/decisão</label></li>
+<li><input type="checkbox" id="c13"><label for="c13">Reserva de 12 meses e caixa da empresa de 12–18 meses</label></li>
+<li><input type="checkbox" id="c14"><label for="c14">Time inicial contratado com cultura e acordo de sócios sólidos</label></li>
+</ul></div>
+
+<div class="phase"><h3>Fase 3 — 38 a 50: escalar, reciclar e descansar</h3>
+<p>Escalar o que funciona, reciclar exit em consolidação ou nova aposta, e desacelerar por degraus de patrimônio.</p>
+<ul class="check">
+<li><input type="checkbox" id="c15"><label for="c15">Liquidez parcial realizada e patrimônio diversificado</label></li>
+<li><input type="checkbox" id="c16"><label for="c16">Capital reciclado com tese escrita (roll-up, nova empresa ou investimento)</label></li>
+<li><input type="checkbox" id="c17"><label for="c17">Sabático e tempo de qualidade com família planejados</label></li>
+<li><input type="checkbox" id="c18"><label for="c18">Saúde, relacionamentos e vida fora do trabalho em dia</label></li>
+</ul></div>
+</section>
+
+<section id="sites">
+<h2>🔗 Meus sites</h2>
+<p class="lead">O ecossistema inteiro, cada site com um papel:</p>
+<div class="sites">
+<a class="site-card" href="https://kauesn.github.io/evolucao-estudos/" target="_blank" rel="noopener"><strong>📚 NSL — Never Stop Learning</strong><span>Estudos, aulas, treinos e banco de tempo de lazer.</span></a>
+<a class="site-card" href="https://kauesn.github.io/kaizen-level-up/" target="_blank" rel="noopener"><strong>🎯 Kaizen Level-Up</strong><span>Metas, organização, finanças e sistema de recompensas.</span></a>
+<a class="site-card" href="https://kauesn.github.io/alpha-assessor/" target="_blank" rel="noopener"><strong>📈 Alpha Assessor</strong><span>Rumo à referência global como assessor de investimentos.</span></a>
+<a class="site-card" href="https://kauesn.github.io/rumo-ao-bilhao/" target="_blank" rel="noopener"><strong>💰 Rumo ao US$ 1 Bilhão</strong><span>Este site: a rota de longo prazo, cauda extrema com proteção e saúde.</span></a>
+</div>
+</section>
+
+<section id="fontes">
+<h2>📖 Fontes e caveats</h2>
+<div class="card">
+<ul>
+<li>Probabilidades são <strong>estimativas ilustrativas de ordem de grandeza</strong>, calibradas por base rates públicas. Não são previsão nem garantia de resultado.</li>
+<li>Contagens de bilionários e fortunas: <a href="https://www.forbes.com/billionaires/" target="_blank" rel="noopener">Forbes Billionaires</a> (edição 2026). Participações e fortunas privadas divergem entre fontes.</li>
+<li>Diluição de fundadores e equity de funcionários iniciais: estudos da <a href="https://carta.com/" target="_blank" rel="noopener">Carta</a>.</li>
+<li>Search funds: <a href="https://www.gsb.stanford.edu/" target="_blank" rel="noopener">Stanford GSB Search Fund Study</a> e estudos internacionais do <a href="https://www.iese.edu/" target="_blank" rel="noopener">IESE</a>.</li>
+<li>Franquias e mercado brasileiro: <a href="https://www.abf.com.br/" target="_blank" rel="noopener">ABF</a>; gestoras e mercado de capitais: <a href="https://www.anbima.com.br/" target="_blank" rel="noopener">ANBIMA</a>.</li>
+<li>Câmbio de referência usado nas calculadoras: R$ 5,79/US$ (editável). Múltiplos futuros, regulação e mercado podem mudar qualquer conta.</li>
+<li>Este site é um plano pessoal de estudos e organização, não recomendação de investimento.</li>
+</ul>
+</div>
+</section>
+
+<footer>
+<p><strong>Rumo ao US$ 1 Bilhão</strong> — cauda extrema, cenário otimista, esforço que depende de mim, proteção em crises e saúde como restrição dura.</p>
+<p>Força sem agressividade, ambição sem autodestruição, disciplina sem crueldade consigo mesmo.</p>
+</footer>
 </div>
 <script>
-const items=["Dominar vendas e distribuição (a habilidade que paga equity)","Construir rede com fundadores e operadores globais","Aprender inglês fluente para negociar em dólar","Estudar IA aplicada a negócios toda semana","Validar uma oferta B2B com clientes reais pagando","Manter reserva de emergência e caixa de contingência","Treinar, dormir bem e cuidar da mente — restrição dura","Revisar as rotas a cada trimestre e dobrar no que funciona"];
-const KEY="rumo-ao-bilhao-checklist-v1";
-let state={};try{state=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
-const list=document.getElementById("list");
-function render(){list.innerHTML="";let done=0;items.forEach((t,i)=>{const li=document.createElement("li");if(state[i]){li.className="done";done++}const cb=document.createElement("input");cb.type="checkbox";cb.checked=!!state[i];const sp=document.createElement("span");sp.textContent=t;li.append(cb,sp);li.onclick=()=>{state[i]=!state[i];localStorage.setItem(KEY,JSON.stringify(state));render()};list.appendChild(li)});document.getElementById("bar").style.width=(done/items.length*100)+"%";document.getElementById("count").textContent=done+" de "+items.length+" concluídos"}
-render();
+(function(){
+"use strict";
+var fmtBRL=function(v){return v.toLocaleString("pt-BR",{style:"currency",currency:"BRL",maximumFractionDigits:0});};
+var fmtNum=function(v){return Math.round(v).toLocaleString("pt-BR");};
+var num=function(id){var el=document.getElementById(id);return el?parseFloat(el.value):NaN;};
+var set=function(id,txt){var el=document.getElementById(id);if(el)el.textContent=txt;};
+
+function calcAporte(){
+  var idade=num("ap-idade"),meta=num("ap-meta"),ret=num("ap-retorno")/100,valor=num("ap-valor")*1e9,cambio=num("ap-cambio");
+  var anos=meta-idade;
+  if(!(anos>0)||!(valor>0)||!(cambio>0)){set("ap-resultado","—");set("ap-detalhe","Confira as idades e os valores.");return;}
+  var n=anos*12, r=Math.pow(1+ret,1/12)-1, alvo=valor*cambio;
+  var pmt=r>0?alvo*r/(Math.pow(1+r,n)-1):alvo/n;
+  set("ap-resultado",fmtBRL(pmt)+" / mês");
+  set("ap-detalhe","Por "+anos+" anos ("+n+" meses) para acumular "+fmtBRL(alvo)+" a "+(ret*100).toFixed(1)+"% real ao ano. É a prova de que aporte sozinho não chega: precisa de equity.");
+}
+function calcEquity(){
+  var part=num("eq-part")/100,mult=num("eq-mult");
+  if(!(part>0)||part>1||!(mult>0)){set("eq-resultado","—");set("eq-detalhe","Participação entre 1% e 100%.");return;}
+  var valuation=1/part, arr=valuation*1000/mult;
+  set("eq-resultado","US$ "+valuation.toFixed(2).replace(".",",")+" bilhões");
+  set("eq-detalhe","Com "+(part*100).toFixed(0)+"% da empresa. A "+mult+"x ARR, isso pede ARR de ~US$ "+fmtNum(arr)+" milhões/ano.");
+}
+function calcClientes(){
+  var arr=num("cl-arr")*1e6,ticket=num("cl-ticket"),cambio=num("cl-cambio");
+  if(!(arr>0)||!(ticket>0)||!(cambio>0)){set("cl-resultado","—");set("cl-detalhe","Confira os valores.");return;}
+  var clientes=arr*cambio/(ticket*12);
+  set("cl-resultado",fmtNum(clientes)+" clientes");
+  set("cl-detalhe","Pagando "+fmtBRL(ticket)+"/mês cada, para um ARR de US$ "+fmtNum(arr/1e6)+" milhões (câmbio R$ "+cambio.toFixed(2).replace(".",",")+").");
+}
+function calcCrescimento(){
+  var mrr=num("gr-mrr")*1000,taxa=num("gr-taxa")/100,arr=num("gr-arr")*1e6,cambio=num("gr-cambio");
+  if(!(mrr>0)||!(taxa>0)||!(arr>0)||!(cambio>0)){set("gr-resultado","—");set("gr-detalhe","Confira os valores.");return;}
+  var alvoMrr=arr*cambio/12;
+  if(alvoMrr<=mrr){set("gr-resultado","Já atingido");set("gr-detalhe","O MRR atual já supera o alvo.");return;}
+  var anos=Math.log(alvoMrr/mrr)/Math.log(1+taxa);
+  set("gr-resultado",anos.toFixed(1).replace(".",",")+" anos");
+  set("gr-detalhe","De "+fmtBRL(mrr)+"/mês até "+fmtBRL(alvoMrr)+"/mês, crescendo "+(taxa*100).toFixed(0)+"% ao ano sem parar.");
+}
+var calcs=[["ap-",calcAporte],["eq-",calcEquity],["cl-",calcClientes],["gr-",calcCrescimento]];
+calcs.forEach(function(pair){
+  document.querySelectorAll('input[id^="'+pair[0]+'"]').forEach(function(el){
+    el.addEventListener("input",pair[1]);
+  });
+  pair[1]();
+});
+
+/* Mapa mental */
+document.querySelectorAll(".mm-toggle").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    var branch=btn.parentElement;
+    var open=branch.classList.toggle("open");
+    btn.setAttribute("aria-expanded",open?"true":"false");
+  });
+});
+
+/* Checklist salvo */
+var KEY="rumo-bilhao-checklist-v1";
+var boxes=Array.prototype.slice.call(document.querySelectorAll("ul.check input[type=checkbox]"));
+function loadState(){
+  try{return JSON.parse(localStorage.getItem(KEY)||"{}");}catch(e){return {};}
+}
+function saveState(state){
+  try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}
+}
+function renderProgress(){
+  var done=boxes.filter(function(b){return b.checked;}).length;
+  var pct=boxes.length?Math.round(done/boxes.length*100):0;
+  var bar=document.getElementById("progress-bar");
+  var shell=document.getElementById("progress-shell");
+  if(bar)bar.style.width=pct+"%";
+  if(shell)shell.setAttribute("aria-valuenow",String(pct));
+  set("progress-text",pct+"% concluído ("+done+" de "+boxes.length+" itens)");
+}
+var state=loadState();
+boxes.forEach(function(box){
+  if(state[box.id])box.checked=true;
+  box.closest("li").classList.toggle("done",box.checked);
+  box.addEventListener("change",function(){
+    state[box.id]=box.checked;
+    saveState(state);
+    box.closest("li").classList.toggle("done",box.checked);
+    renderProgress();
+  });
+});
+renderProgress();
+})();
 </script>
 </body>
 </html>
