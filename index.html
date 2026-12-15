@@ -6,107 +6,230 @@
 <title>Rumo ao US$ 1 Bilhão — Cauda Extrema, Esforço e Proteção</title>
 <meta name="description" content="Estudo e plano de longo prazo rumo a US$ 1 bilhão: rotas mais prováveis que dependem de esforço, calculadoras, mapa mental, proteção em crises, cuidados e checklist.">
 <style>
-:root{--bg:#0a0d12;--bg2:#0f141d;--card:#141b27;--card2:#1a2334;--text:#eef2f8;--muted:#a7b6c9;--gold:#f5c542;--gold2:#ffdf8a;--green:#35d07f;--red:#ff6b6b;--blue:#5aa9ff;--border:#27344a;--radius:18px}
+:root{
+  --bg:#070a0f;--bg2:#0c1119;--card:#101826;--card2:#162032;--card3:#1b2942;
+  --text:#f2f5fa;--muted:#aebdd2;--faint:#8496b0;
+  --gold:#f5c542;--gold2:#ffe29a;--gold-dim:rgba(245,197,66,.14);
+  --green:#3dd68c;--red:#ff7a7a;--blue:#6db3ff;
+  --border:#243349;--border-soft:#1a2639;
+  --radius:20px;--radius-s:14px;
+  --shadow:0 18px 44px rgba(0,0,0,.42),0 2px 10px rgba(0,0,0,.30);
+  --shadow-s:0 8px 24px rgba(0,0,0,.32);
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:radial-gradient(1100px 560px at 85% -10%,rgba(245,197,66,.16),transparent 60%),radial-gradient(900px 500px at -10% 20%,rgba(90,169,255,.10),transparent 55%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;overflow-x:hidden}
-a{color:var(--gold2)}
-.wrap{max-width:1020px;margin:0 auto;padding:0 16px 64px}
-nav{position:sticky;top:0;z-index:20;background:rgba(10,13,18,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
-nav .inner{max-width:1020px;margin:0 auto;padding:10px 16px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  background:
+    radial-gradient(1200px 620px at 88% -12%,rgba(245,197,66,.17),transparent 60%),
+    radial-gradient(950px 540px at -12% 16%,rgba(109,179,255,.11),transparent 55%),
+    radial-gradient(800px 500px at 50% 115%,rgba(61,214,140,.06),transparent 60%),
+    var(--bg);
+  color:var(--text);font-family:var(--font);line-height:1.65;overflow-x:hidden;
+  font-size:16.5px;letter-spacing:.002em;
+}
+::selection{background:rgba(245,197,66,.35);color:#fff}
+a{color:var(--gold2);text-underline-offset:3px}
+a:hover{color:var(--gold)}
+:focus-visible{outline:3px solid rgba(245,197,66,.75);outline-offset:3px;border-radius:6px}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--gold);color:#141414;font-weight:800;padding:10px 16px;border-radius:0 0 12px 0;z-index:100}
+.skip-link:focus{left:0}
+.wrap{max-width:1060px;margin:0 auto;padding:0 18px 72px}
+
+/* ---------- Navegação ---------- */
+nav{position:sticky;top:0;z-index:50;background:rgba(7,10,15,.86);backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid var(--border-soft);box-shadow:0 6px 24px rgba(0,0,0,.35)}
+nav .inner{max-width:1060px;margin:0 auto;padding:10px 18px;display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;align-items:center}
 nav .inner::-webkit-scrollbar{display:none}
-nav a{flex:none;color:var(--muted);text-decoration:none;font-size:.86rem;font-weight:600;padding:7px 12px;border:1px solid var(--border);border-radius:999px;background:var(--bg2)}
-nav a:hover,nav a:focus{color:var(--text);border-color:var(--gold)}
-header.hero{text-align:center;padding:56px 8px 30px}
-.kicker{letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-size:.76rem;font-weight:800}
-h1{font-size:clamp(2.2rem,7vw,4rem);line-height:1.05;margin:14px 0}
-h1 .gold{color:var(--gold)}
-.sub{color:var(--muted);max-width:700px;margin:0 auto;font-size:1.05rem}
-.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:30px;text-align:left}
-.pillar{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius);padding:18px}
-.pillar strong{display:block;margin-bottom:6px}
-.pillar p{color:var(--muted);font-size:.93rem}
-section{margin-top:52px;scroll-margin-top:76px}
-section>h2{font-size:clamp(1.5rem,4vw,2rem);line-height:1.2;margin-bottom:8px}
-.lead{color:var(--muted);max-width:780px;margin-bottom:18px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius);padding:20px}
-.card h3{margin-bottom:8px;font-size:1.08rem}
-.card p,.card li{color:var(--muted);font-size:.95rem}
-.card ul{padding-left:18px;display:grid;gap:5px;margin-top:8px}
-.tag{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#141414;background:var(--gold);border-radius:999px;padding:3px 10px;margin-bottom:10px}
-.tag.green{background:var(--green)} .tag.blue{background:var(--blue);color:#0b1220} .tag.red{background:var(--red);color:#fff}
-.big{font-size:1.9rem;font-weight:800;color:var(--gold);line-height:1.15}
-.stat-label{color:var(--muted);font-size:.88rem}
-.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);background:var(--card)}
-table{width:100%;border-collapse:collapse;min-width:560px;font-size:.93rem}
-th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--border);vertical-align:top}
-th{color:var(--gold2);background:var(--bg2)}
-td{color:var(--muted)} td:first-child{color:var(--text);font-weight:600}
-tr:last-child td{border-bottom:none}
-.callout{border:1px solid rgba(245,197,66,.45);background:rgba(245,197,66,.07);border-radius:var(--radius);padding:18px 20px;margin-top:16px}
+nav .brand{flex:none;font-weight:900;letter-spacing:.02em;color:var(--text);text-decoration:none;margin-right:8px;font-size:.95rem;white-space:nowrap}
+nav .brand em{color:var(--gold);font-style:normal}
+nav a.pill{flex:none;color:var(--muted);text-decoration:none;font-size:.855rem;font-weight:650;padding:7px 13px;border:1px solid var(--border);border-radius:999px;background:rgba(16,24,38,.7);transition:color .18s,border-color .18s,background .18s,transform .18s}
+nav a.pill:hover,nav a.pill:focus-visible{color:var(--text);border-color:var(--gold);transform:translateY(-1px)}
+nav a.pill.active{color:#171204;background:linear-gradient(180deg,var(--gold2),var(--gold));border-color:var(--gold);font-weight:800}
+
+/* ---------- Hero ---------- */
+header.hero{text-align:center;padding:74px 8px 34px;position:relative}
+.kicker{display:inline-block;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);font-size:.74rem;font-weight:850;border:1px solid rgba(245,197,66,.4);background:var(--gold-dim);padding:7px 16px;border-radius:999px}
+h1{font-size:clamp(2.5rem,7.5vw,4.4rem);line-height:1.02;margin:22px 0 16px;font-weight:900;letter-spacing:-.02em}
+h1 .gold{background:linear-gradient(92deg,var(--gold2),var(--gold) 55%,#e8a91c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);max-width:730px;margin:0 auto;font-size:1.08rem;line-height:1.7}
+.hero-stats{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:28px}
+.hero-stats .hs{border:1px solid var(--border);background:linear-gradient(180deg,var(--card2),var(--card));border-radius:14px;padding:11px 18px;min-width:148px;box-shadow:var(--shadow-s)}
+.hero-stats .hs b{display:block;font-size:1.12rem;color:var(--gold2);line-height:1.25}
+.hero-stats .hs span{color:var(--faint);font-size:.8rem;font-weight:650;letter-spacing:.04em;text-transform:uppercase}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(228px,1fr));gap:15px;margin-top:34px;text-align:left}
+.pillar{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow-s);transition:transform .2s,border-color .2s}
+.pillar:hover{transform:translateY(-3px);border-color:rgba(245,197,66,.55)}
+.pillar strong{display:block;margin-bottom:7px;font-size:1.02rem}
+.pillar p{color:var(--muted);font-size:.94rem}
+
+/* ---------- Seções ---------- */
+section{margin-top:64px;scroll-margin-top:82px}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-size:.72rem;font-weight:850;margin-bottom:8px}
+section>h2{font-size:clamp(1.65rem,4.4vw,2.25rem);line-height:1.16;margin-bottom:10px;font-weight:850;letter-spacing:-.015em}
+.lead{color:var(--muted);max-width:800px;margin-bottom:22px;font-size:1.02rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(262px,1fr));gap:16px}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow-s);transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:rgba(245,197,66,.45)}
+.card h3{margin-bottom:9px;font-size:1.1rem;line-height:1.35}
+.card p,.card li{color:var(--muted);font-size:.955rem}
+.card ul{padding-left:19px;display:grid;gap:6px;margin-top:9px}
+.card li::marker{color:var(--gold)}
+.tag{display:inline-block;font-size:.69rem;font-weight:850;letter-spacing:.09em;text-transform:uppercase;color:#171204;background:linear-gradient(180deg,var(--gold2),var(--gold));border-radius:999px;padding:4px 11px;margin-bottom:12px}
+.tag.green{background:linear-gradient(180deg,#7dedba,var(--green))}
+.tag.blue{background:linear-gradient(180deg,#a8d2ff,var(--blue));color:#081426}
+.tag.red{background:linear-gradient(180deg,#ffa3a3,var(--red));color:#2b0606}
+.big{font-size:2.15rem;font-weight:900;color:var(--gold);line-height:1.12;letter-spacing:-.01em}
+.stat-label{color:var(--muted);font-size:.9rem;margin-top:5px}
+.callout{border:1px solid rgba(245,197,66,.5);background:linear-gradient(180deg,rgba(245,197,66,.10),rgba(245,197,66,.04));border-radius:var(--radius);padding:20px 22px;margin-top:18px;box-shadow:var(--shadow-s)}
 .callout p{color:var(--muted)} .callout strong{color:var(--text)}
-/* Mapa mental */
-.mindmap{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:18px}
-.mm-root{text-align:center;font-weight:800;font-size:1.15rem;background:linear-gradient(180deg,#2a2110,#1c1708);border:1px solid rgba(245,197,66,.55);color:var(--gold2);border-radius:999px;padding:12px 18px;max-width:420px;margin:0 auto 16px}
-.mm-branch{border:1px solid var(--border);border-radius:14px;margin-top:10px;background:var(--bg2);overflow:hidden}
-.mm-toggle{width:100%;text-align:left;background:none;border:none;color:var(--text);font:inherit;font-weight:700;padding:14px 16px;cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:center}
-.mm-toggle:hover,.mm-toggle:focus-visible{background:rgba(245,197,66,.06);outline:2px solid rgba(245,197,66,.5);outline-offset:-2px}
-.mm-toggle .chev{color:var(--gold);transition:transform .2s;flex:none}
+
+/* ---------- Tabelas ---------- */
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius);background:var(--card);box-shadow:var(--shadow-s);-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.94rem}
+caption{text-align:left;padding:14px 16px 4px;color:var(--faint);font-size:.85rem;font-weight:650}
+th,td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--border-soft);vertical-align:top}
+th{color:var(--gold2);background:var(--bg2);font-size:.8rem;letter-spacing:.07em;text-transform:uppercase}
+td{color:var(--muted)} td:first-child{color:var(--text);font-weight:700}
+tbody tr{transition:background .15s}
+tbody tr:hover{background:rgba(245,197,66,.045)}
+tr:last-child td{border-bottom:none}
+
+/* ---------- Gráficos CSS ---------- */
+.chart{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow-s);margin-bottom:18px}
+.chart h3{font-size:1.05rem;margin-bottom:4px}
+.chart .chart-note{color:var(--faint);font-size:.86rem;margin-bottom:16px}
+.bar-row{display:grid;grid-template-columns:minmax(120px,210px) 1fr auto;gap:12px;align-items:center;padding:7px 0}
+.bar-row .bar-label{color:var(--text);font-weight:650;font-size:.92rem;line-height:1.35}
+.bar-row .bar-value{color:var(--gold2);font-weight:800;font-size:.92rem;white-space:nowrap;font-variant-numeric:tabular-nums}
+.bar-track{background:rgba(255,255,255,.055);border:1px solid var(--border-soft);border-radius:999px;height:16px;overflow:hidden}
+.bar-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,#c98f16,var(--gold) 60%,var(--gold2));width:0;transition:width 1s cubic-bezier(.22,.8,.3,1)}
+.bar-fill.green{background:linear-gradient(90deg,#1d9e63,var(--green))}
+.bar-fill.blue{background:linear-gradient(90deg,#3a7fd6,var(--blue))}
+.chart .axis{display:flex;justify-content:space-between;color:var(--faint);font-size:.76rem;margin-top:10px;border-top:1px dashed var(--border);padding-top:8px}
+
+/* ---------- Mapa mental ---------- */
+.mindmap{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.mm-root{text-align:center;font-weight:900;font-size:1.2rem;letter-spacing:.03em;background:linear-gradient(180deg,#33270e,#1e1808);border:1.5px solid rgba(245,197,66,.65);color:var(--gold2);border-radius:999px;padding:14px 20px;max-width:440px;margin:0 auto 18px;box-shadow:0 10px 30px rgba(245,197,66,.14)}
+.mm-branch{border:1px solid var(--border);border-radius:var(--radius-s);margin-top:11px;background:rgba(12,17,25,.75);overflow:hidden;transition:border-color .18s}
+.mm-branch:hover{border-color:rgba(245,197,66,.45)}
+.mm-branch.open{border-color:rgba(245,197,66,.55)}
+.mm-toggle{width:100%;text-align:left;background:none;border:none;color:var(--text);font:inherit;font-weight:750;padding:15px 17px;cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:52px}
+.mm-toggle:hover{background:rgba(245,197,66,.06)}
+.mm-toggle:focus-visible{outline:3px solid rgba(245,197,66,.75);outline-offset:-3px}
+.mm-toggle .chev{color:var(--gold);transition:transform .25s;flex:none;font-size:.85rem}
 .mm-branch.open .mm-toggle .chev{transform:rotate(90deg)}
-.mm-body{display:none;padding:0 16px 14px}
-.mm-branch.open .mm-body{display:block}
-.mm-body ul{padding-left:18px;display:grid;gap:5px}
-.mm-body li{color:var(--muted);font-size:.94rem}
+.mm-body{display:none;padding:2px 17px 16px}
+.mm-branch.open .mm-body{display:block;animation:fadeSlide .28s ease}
+.mm-body ul{padding-left:19px;display:grid;gap:6px}
+.mm-body li{color:var(--muted);font-size:.95rem}
+.mm-body li::marker{color:var(--gold)}
 .mm-body li strong{color:var(--text)}
-/* Calculadoras */
-.calc label{display:block;font-size:.85rem;color:var(--muted);font-weight:600;margin-top:12px}
-.calc input{width:100%;margin-top:5px;background:var(--bg);border:1px solid var(--border);border-radius:10px;color:var(--text);padding:11px 12px;font:inherit;font-size:1rem}
-.calc input:focus{outline:2px solid rgba(245,197,66,.6);border-color:var(--gold)}
-.result{margin-top:16px;background:rgba(53,208,127,.08);border:1px solid rgba(53,208,127,.4);border-radius:12px;padding:14px 16px}
-.result .value{font-size:1.35rem;font-weight:800;color:var(--green)}
+@keyframes fadeSlide{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* ---------- Calculadoras ---------- */
+.calc label{display:block;font-size:.86rem;color:var(--muted);font-weight:650;margin-top:13px}
+.calc input{width:100%;margin-top:6px;background:var(--bg);border:1px solid var(--border);border-radius:11px;color:var(--text);padding:12px 13px;font:inherit;font-size:1rem;font-variant-numeric:tabular-nums;transition:border-color .15s,box-shadow .15s}
+.calc input:hover{border-color:#33465f}
+.calc input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(245,197,66,.25)}
+.result{margin-top:17px;background:linear-gradient(180deg,rgba(61,214,140,.12),rgba(61,214,140,.05));border:1px solid rgba(61,214,140,.45);border-radius:var(--radius-s);padding:15px 17px}
+.result .value{font-size:1.45rem;font-weight:900;color:var(--green);line-height:1.25;font-variant-numeric:tabular-nums}
 .result p{color:var(--muted);font-size:.9rem}
-.formula{font-size:.85rem;color:var(--muted);margin-top:10px;border-top:1px dashed var(--border);padding-top:10px}
-/* Rotas */
-.route-head{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;justify-content:space-between}
-.prob{font-weight:800;color:var(--gold);white-space:nowrap}
-/* Playbooks */
-details.play{background:var(--card);border:1px solid var(--border);border-radius:14px;margin-top:10px;overflow:hidden}
-details.play summary{cursor:pointer;font-weight:700;padding:15px 17px;list-style:none}
+.formula{font-size:.855rem;color:var(--faint);margin-top:12px;border-top:1px dashed var(--border);padding-top:11px;line-height:1.6}
+
+/* ---------- Rotas ---------- */
+.route-head{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-start;justify-content:space-between;margin-bottom:4px}
+.route-head h3{margin-bottom:0;max-width:78%}
+.prob{font-weight:900;color:#171204;background:linear-gradient(180deg,var(--gold2),var(--gold));border-radius:999px;padding:4px 12px;white-space:nowrap;font-size:.88rem;font-variant-numeric:tabular-nums;box-shadow:0 4px 14px rgba(245,197,66,.22)}
+
+/* ---------- Playbooks ---------- */
+details.play{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius-s);margin-top:11px;overflow:hidden;box-shadow:var(--shadow-s);transition:border-color .18s}
+details.play:hover{border-color:rgba(245,197,66,.45)}
+details.play[open]{border-color:rgba(245,197,66,.55)}
+details.play summary{cursor:pointer;font-weight:750;padding:16px 18px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:54px}
 details.play summary::-webkit-details-marker{display:none}
-details.play summary::after{content:"＋";float:right;color:var(--gold)}
+details.play summary::after{content:"＋";color:var(--gold);font-weight:900;flex:none}
 details.play[open] summary::after{content:"－"}
-details.play .play-body{padding:0 17px 16px;color:var(--muted);font-size:.94rem;display:grid;gap:7px}
+details.play summary:hover{background:rgba(245,197,66,.05)}
+details.play .play-body{padding:2px 18px 17px;color:var(--muted);font-size:.95rem;display:grid;gap:8px;animation:fadeSlide .28s ease}
 details.play .play-body strong{color:var(--text)}
-/* Checklist */
-.progress-shell{background:var(--bg2);border:1px solid var(--border);border-radius:999px;height:16px;overflow:hidden;margin:14px 0 6px}
-.progress-bar{height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--green));transition:width .3s}
-ul.check{list-style:none;display:grid;gap:10px;margin-top:14px}
-ul.check li{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:13px 15px;display:flex;gap:12px;align-items:flex-start}
-ul.check input{width:21px;height:21px;accent-color:var(--gold);margin-top:2px;flex:none;cursor:pointer}
-ul.check label{cursor:pointer;color:var(--text);font-size:.96rem}
+
+/* ---------- Checklist / plano ---------- */
+.progress-shell{background:var(--bg2);border:1px solid var(--border);border-radius:999px;height:18px;overflow:hidden;margin:16px 0 7px}
+.progress-bar{height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--green));border-radius:999px;transition:width .45s cubic-bezier(.22,.8,.3,1)}
+ul.check{list-style:none;display:grid;gap:10px;margin-top:15px}
+ul.check li{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius-s);padding:14px 16px;display:flex;gap:13px;align-items:flex-start;transition:border-color .15s,opacity .15s}
+ul.check li:hover{border-color:rgba(245,197,66,.45)}
+ul.check input{width:22px;height:22px;accent-color:var(--gold);margin-top:2px;flex:none;cursor:pointer}
+ul.check label{cursor:pointer;color:var(--text);font-size:.965rem;line-height:1.55}
+ul.check li.done{opacity:.72}
 ul.check li.done label{color:var(--muted);text-decoration:line-through}
-.phase{margin-top:26px}
-.phase h3{font-size:1.2rem}
+.phase{margin-top:30px}
+.phase h3{font-size:1.22rem;margin-bottom:4px}
 .phase p{color:var(--muted)}
-.sites{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
-.site-card{display:block;text-decoration:none;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius);padding:18px}
-.site-card:hover,.site-card:focus{border-color:var(--gold)}
-.site-card strong{color:var(--text);display:block;margin-bottom:5px}
-.site-card span{color:var(--muted);font-size:.92rem}
-footer{margin-top:56px;border-top:1px solid var(--border);padding-top:22px;color:var(--muted);font-size:.9rem;display:grid;gap:10px}
-@media (max-width:560px){header.hero{padding-top:38px}.card,.pillar{padding:16px}th,td{padding:10px}}
+
+/* ---------- Sites / rodapé ---------- */
+.sites{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:15px}
+.site-card{display:block;text-decoration:none;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow-s);transition:transform .2s,border-color .2s}
+.site-card:hover,.site-card:focus-visible{border-color:var(--gold);transform:translateY(-3px)}
+.site-card strong{color:var(--text);display:block;margin-bottom:6px;font-size:1.02rem}
+.site-card span{color:var(--muted);font-size:.93rem}
+.site-card .go{display:block;margin-top:12px;color:var(--gold);font-weight:800;font-size:.86rem}
+footer{margin-top:68px;border-top:1px solid var(--border);padding:28px 4px 8px;color:var(--muted);font-size:.92rem;display:grid;gap:10px;text-align:center}
+footer strong{color:var(--text)}
+footer .motto{color:var(--gold2);font-weight:700}
+#to-top{position:fixed;right:18px;bottom:18px;z-index:60;width:48px;height:48px;border-radius:50%;border:1px solid rgba(245,197,66,.6);background:rgba(12,17,25,.92);color:var(--gold);font-size:1.15rem;font-weight:900;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .25s,transform .25s}
+#to-top.show{opacity:1;pointer-events:auto;transform:none}
+#to-top:hover{background:var(--gold);color:#171204}
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}
+  .reveal{opacity:1;transform:none}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 14px 60px}
+  header.hero{padding:46px 2px 26px}
+  section{margin-top:50px}
+  .card,.pillar,.chart,.mindmap{padding:17px}
+  .hero-stats .hs{min-width:calc(50% - 6px);flex:1}
+  .bar-row{grid-template-columns:1fr auto;grid-template-areas:"label value" "track track";row-gap:5px}
+  .bar-row .bar-label{grid-area:label}
+  .bar-row .bar-value{grid-area:value}
+  .bar-row .bar-track{grid-area:track}
+  th,td{padding:11px 12px}
+  nav .brand{display:none}
+  .route-head h3{max-width:100%}
+}
+@media print{
+  nav,#to-top{display:none!important}
+  body{background:#fff;color:#111}
+  .card,.pillar,.chart,.mindmap,.site-card,details.play,ul.check li{background:#fff;border-color:#ccc;box-shadow:none}
+  .card p,.card li,.lead,.sub,.pillar p,td{color:#333}
+  section{margin-top:34px}
+}
 </style>
 </head>
 <body>
-<nav aria-label="Navegação do site"><div class="inner">
-<a href="#mapa">Mapa mental</a><a href="#historia">História</a><a href="#mercado">Mercado</a><a href="#calculadoras">Calculadoras</a><a href="#rotas">Rotas</a><a href="#idade">Idade</a><a href="#protecao">Proteção</a><a href="#cuidados">Cuidados</a><a href="#plano">Plano</a><a href="#sites">Meus sites</a><a href="#fontes">Fontes</a>
+<a class="skip-link" href="#mapa">Pular para o conteúdo</a>
+<nav aria-label="Navegação do site"><div class="inner"><a class="brand" href="#topo">Rumo ao <em>US$ 1 Bi</em></a>
+<a class="pill" href="#mapa">Mapa mental</a><a class="pill" href="#historia">História</a><a class="pill" href="#mercado">Mercado</a><a class="pill" href="#calculadoras">Calculadoras</a><a class="pill" href="#rotas">Rotas</a><a class="pill" href="#idade">Idade</a><a class="pill" href="#protecao">Proteção</a><a class="pill" href="#cuidados">Cuidados</a><a class="pill" href="#plano">Plano</a><a class="pill" href="#sites">Meus sites</a><a class="pill" href="#fontes">Fontes</a>
 </div></nav>
 <div class="wrap">
-<header class="hero">
+<header class="hero" id="topo">
 <p class="kicker">Cauda extrema · Cenário otimista · Esforço que depende de mim</p>
 <h1>Rumo ao <span class="gold">US$ 1 Bilhão</span></h1>
 <p class="sub">O plano de longo prazo de um jovem de 22 anos começando a carreira comercial em investimentos no Brasil: mirar a cauda extrema com as rotas mais prováveis, construídas com esforço e dedicação — sem destruir a saúde e com proteção para atravessar crises.</p>
+
+<div class="hero-stats" aria-label="Números-âncora do plano">
+<div class="hs"><b>US$ 10–20 bi</b><span>empresa-alvo</span></div>
+<div class="hs"><b>10–20%</b><span>participação a reter</span></div>
+<div class="hs"><b>35–45 anos</b><span>janela otimista</span></div>
+<div class="hs"><b>4 rotas</b><span>que dependem de esforço</span></div>
+</div>
 <div class="pillars">
 <div class="pillar"><strong>🎯 Cauda extrema, cenário otimista</strong><p>Mirar empresa de US$ 10–20 bilhões, reter 10–20% de participação e receita em dólar. O otimismo está na mira e na dedicação; os números de probabilidade continuam honestos.</p></div>
 <div class="pillar"><strong>💪 Só o que depende de esforço</strong><p>Habilidade comercial, distribuição, produto, audiência, rede e consistência por anos. Nada de depender de sorte, capital dos outros ou timing perfeito.</p></div>
@@ -116,7 +239,7 @@ footer{margin-top:56px;border-top:1px solid var(--border);padding-top:22px;color
 </header>
 
 <section id="mapa">
-<h2>🧠 Mapa mental</h2>
+<p class="eyebrow">01 · Visão do todo</p><h2>🧠 Mapa mental</h2>
 <p class="lead">Clique em cada ramo para expandir ou recolher. É o plano inteiro numa tela: meta, rotas, habilidades, proteção, cuidados, tempo e a matemática do equity.</p>
 <div class="mindmap">
 <div class="mm-root">US$ 1 BILHÃO PESSOAL</div>
@@ -167,7 +290,7 @@ footer{margin-top:56px;border-top:1px solid var(--border);padding-top:22px;color
 </section>
 
 <section id="historia">
-<h2>📚 História dos bilionários em dólar</h2>
+<p class="eyebrow">02 · Evidência histórica</p><h2>📚 História dos bilionários em dólar</h2>
 <p class="lead">Antes de mirar a cauda, olhar quem já chegou lá — com denominadores, não só com histórias bonitas.</p>
 <div class="grid">
 <div class="card"><p class="big">3.428</p><p class="stat-label">bilionários em dólar no mundo (Forbes 2026), riqueza combinada na casa dos US$ 20 trilhões.</p></div>
@@ -188,7 +311,7 @@ footer{margin-top:56px;border-top:1px solid var(--border);padding-top:22px;color
 </section>
 
 <section id="mercado">
-<h2>🌍 Mercado nacional e global: onde está a cauda</h2>
+<p class="eyebrow">03 · Onde está a cauda</p><h2>🌍 Mercado nacional e global: onde está a cauda</h2>
 <p class="lead">O Brasil forma talento comercial e técnico de elite, mas o mercado que paga em dólar e escala para bilhões está fora. A estratégia é usar o Brasil como base e o mundo como mercado.</p>
 <div class="grid">
 <div class="card"><span class="tag">IA aplicada</span><h3>Software que vende resultado</h3><p>Empresas de IA vendendo para outras empresas (B2B) crescem com margem de software e receita recorrente. Quem domina distribuição nesse mercado vira sócio, não funcionário.</p></div>
@@ -199,7 +322,7 @@ footer{margin-top:56px;border-top:1px solid var(--border);padding-top:22px;color
 </section>
 
 <section id="calculadoras">
-<h2>🧮 Calculadoras</h2>
+<p class="eyebrow">04 · Matemática sem economês</p><h2>🧮 Calculadoras</h2>
 <p class="lead">Edite os números e veja a matemática sem economês. Premissas visíveis em cada conta — mude as premissas, não a realidade.</p>
 <div class="grid">
 <div class="card calc"><span class="tag">Aporte</span><h3>Quanto guardar por mês?</h3>
@@ -235,8 +358,18 @@ footer{margin-top:56px;border-top:1px solid var(--border);padding-top:22px;color
 </section>
 
 <section id="rotas">
-<h2>🛣️ Rotas mais prováveis</h2>
+<p class="eyebrow">05 · Probabilidade × esforço</p><h2>🛣️ Rotas mais prováveis</h2>
 <p class="lead">Ordenadas por probabilidade × controlabilidade pelo esforço. As probabilidades são estimativas ilustrativas de ordem de grandeza até os 50 anos, calibradas por base rates — nenhuma rota garante nada, e nenhuma passa de ~0,1%. A carreira comercial em investimentos fica fora da lista: é o motor de renda, reputação e escola nos primeiros anos, não a rota ao bilhão.</p>
+
+<div class="chart" role="img" aria-label="Gráfico de barras das probabilidades estimadas por rota até os 50 anos, em escala logarítmica: sócio operacional 0,01 a 0,10 por cento; SaaS 0,005 a 0,06; marca 0,004 a 0,05; search fund 0,002 a 0,02.">
+<h3>Probabilidade estimada de US$ 1 bi pessoal até os 50 — por rota</h3>
+<p class="chart-note">Barras proporcionais ao limite superior da faixa, em escala logarítmica (cada passo vale ~10×). Sem escala log, todas pareceriam zero — que é exatamente o tamanho honesto da cauda.</p>
+<div class="bar-row"><span class="bar-label">1. Sócio operacional / cofundador comercial</span><div class="bar-track"><div class="bar-fill" data-w="100"></div></div><span class="bar-value">0,01–0,10%</span></div>
+<div class="bar-row"><span class="bar-label">2. Fundar SaaS / IA B2B em dólar</span><div class="bar-track"><div class="bar-fill" data-w="89"></div></div><span class="bar-value">0,005–0,06%</span></div>
+<div class="bar-row"><span class="bar-label">3. Marca / creator-brand</span><div class="bar-track"><div class="bar-fill" data-w="85"></div></div><span class="bar-value">0,004–0,05%</span></div>
+<div class="bar-row"><span class="bar-label">4. Search fund / roll-up (2 ciclos)</span><div class="bar-track"><div class="bar-fill" data-w="65"></div></div><span class="bar-value">0,002–0,02%</span></div>
+<div class="axis"><span>0,001%</span><span>0,01%</span><span>0,1% (teto das rotas)</span></div>
+</div>
 <div class="grid">
 <div class="card"><div class="route-head"><h3>1. Sócio operacional / cofundador comercial</h3><span class="prob">0,01–0,10%</span></div>
 <p>Entrar como sócio que traz distribuição numa empresa global de IA/fintech/B2B já com tração, negociando 5–20% de equity. A maior probabilidade das rotas — e a que mais usa força comercial.</p>
@@ -279,15 +412,26 @@ footer{margin-top:56px;border-top:1px solid var(--border);padding-top:22px;color
 </section>
 
 <section id="idade">
-<h2>⏳ Idade: quando é plausível chegar — e descansar</h2>
+<p class="eyebrow">06 · Tempo e descanso</p><h2>⏳ Idade: quando é plausível chegar — e descansar</h2>
 <p class="lead">Condicional a conseguir, a distribuição de chegada é bem mais jovem do que a idade média do estoque de bilionários sugere.</p>
+
+<div class="chart" role="img" aria-label="Gráfico de barras da distribuição condicional de idade de chegada: antes dos 35, 8 a 15 por cento dos casos de sucesso; 35 a 39, 20 a 30; 40 a 44, 30 a 40; 45 a 50, 25 a 35.">
+<h3>Distribuição condicional da idade de chegada</h3>
+<p class="chart-note">Parcela dos casos de sucesso por faixa etária (ponto médio das faixas). A janela mais plausível é 40–50, com alvo otimista de 35–45.</p>
+<div class="bar-row"><span class="bar-label">Antes dos 35</span><div class="bar-track"><div class="bar-fill blue" data-w="33"></div></div><span class="bar-value">8–15%</span></div>
+<div class="bar-row"><span class="bar-label">35–39</span><div class="bar-track"><div class="bar-fill blue" data-w="71"></div></div><span class="bar-value">20–30%</span></div>
+<div class="bar-row"><span class="bar-label">40–44</span><div class="bar-track"><div class="bar-fill green" data-w="100"></div></div><span class="bar-value">30–40%</span></div>
+<div class="bar-row"><span class="bar-label">45–50</span><div class="bar-track"><div class="bar-fill blue" data-w="86"></div></div><span class="bar-value">25–35%</span></div>
+<div class="axis"><span>0%</span><span>15%</span><span>35% dos casos de sucesso</span></div>
+</div>
 <div class="table-wrap"><table>
-<tr><th>Faixa de idade</th><th>Parcela dos casos de sucesso</th><th>Leitura</th></tr>
-<tr><td>Antes dos 35</td><td>8–15%</td><td>Exceção: empresa foguete ou marca viral com participação alta.</td></tr>
+<caption>Idade de chegada condicional ao sucesso, por faixa etária</caption>
+<thead><tr><th scope="col">Faixa de idade</th><th scope="col">Parcela dos casos de sucesso</th><th scope="col">Leitura</th></tr></thead>
+<tbody><tr><td>Antes dos 35</td><td>8–15%</td><td>Exceção: empresa foguete ou marca viral com participação alta.</td></tr>
 <tr><td>35–39</td><td>20–30%</td><td>Alvo otimista deste plano: 35–45 anos.</td></tr>
 <tr><td>40–44</td><td>30–40%</td><td>Centro da distribuição. Mediana no papel: 42–45.</td></tr>
 <tr><td>45–50</td><td>25–35%</td><td>Liquidez de verdade costuma vir aos 45–48.</td></tr>
-</table></div>
+</tbody></table></div>
 <div class="grid" style="margin-top:16px">
 <div class="card"><span class="tag green">Degrau 1</span><h3>R$ 10 milhões</h3><p>Liberdade inicial: escolher onde trabalhar, dizer não, respirar. Não precisa esperar o bilhão para viver melhor.</p></div>
 <div class="card"><span class="tag green">Degrau 2</span><h3>R$ 50–100 milhões</h3><p>Desacelerar de verdade: viver de renda com folga, trabalhar por escolha, família e saúde no centro.</p></div>
@@ -296,7 +440,7 @@ footer{margin-top:56px;border-top:1px solid var(--border);padding-top:22px;color
 </section>
 
 <section id="protecao">
-<h2>🛡️ Proteção: vencer as crises</h2>
+<p class="eyebrow">07 · Resiliência</p><h2>🛡️ Proteção: vencer as crises</h2>
 <p class="lead">Trabalhar o dobro na preparação para se organizar em crises e momentos desafiadores — e vencê-los. Dobro de margem de segurança nos tempos bons, não dobro de horas até adoecer.</p>
 <div class="grid">
 <div class="card"><span class="tag">Buffers</span><h3>Caixa é oxigênio</h3><ul><li>Mini-reserva primeiro, depois 3–6 meses de custo de vida, depois 12.</li><li>Na empresa: 12–18 meses de caixa.</li><li>Dívida sob controle, sem alavancagem frágil.</li></ul></div>
@@ -337,7 +481,7 @@ footer{margin-top:56px;border-top:1px solid var(--border);padding-top:22px;color
 </section>
 
 <section id="cuidados">
-<h2>❤️ Cuidados: ambição sem autodestruição</h2>
+<p class="eyebrow">08 · Sustentabilidade</p><h2>❤️ Cuidados: ambição sem autodestruição</h2>
 <p class="lead">Organizar-se também para tirar um pouco o pé do acelerador, descansar e aproveitar a juventude. O plano é de décadas: quem chega inteiro, aproveita.</p>
 <div class="grid">
 <div class="card"><span class="tag green">Sono</span><h3>A base de tudo</h3><p>Telas fora cedo, horário consistente de dormir e acordar. Sono é onde memória, humor e decisão se reparam — é ferramenta de performance, não luxo.</p></div>
@@ -350,7 +494,7 @@ footer{margin-top:56px;border-top:1px solid var(--border);padding-top:22px;color
 </section>
 
 <section id="plano">
-<h2>🗓️ Plano por fases + checklist</h2>
+<p class="eyebrow">09 · Execução</p><h2>🗓️ Plano por fases + checklist</h2>
 <p class="lead">Marque o que for concluindo — fica salvo neste navegador. Revisão trimestral: esforço, números, saúde e riscos.</p>
 <div class="progress-shell" role="progressbar" aria-label="Progresso do checklist" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-shell"><div class="progress-bar" id="progress-bar"></div></div>
 <p class="stat-label" id="progress-text">0% concluído</p>
@@ -390,18 +534,18 @@ footer{margin-top:56px;border-top:1px solid var(--border);padding-top:22px;color
 </section>
 
 <section id="sites">
-<h2>🔗 Meus sites</h2>
+<p class="eyebrow">10 · Ecossistema</p><h2>🔗 Meus sites</h2>
 <p class="lead">O ecossistema inteiro, cada site com um papel:</p>
 <div class="sites">
-<a class="site-card" href="https://kauesn.github.io/evolucao-estudos/" target="_blank" rel="noopener"><strong>📚 NSL — Never Stop Learning</strong><span>Estudos, aulas, treinos e banco de tempo de lazer.</span></a>
-<a class="site-card" href="https://kauesn.github.io/kaizen-level-up/" target="_blank" rel="noopener"><strong>🎯 Kaizen Level-Up</strong><span>Metas, organização, finanças e sistema de recompensas.</span></a>
-<a class="site-card" href="https://kauesn.github.io/alpha-assessor/" target="_blank" rel="noopener"><strong>📈 Alpha Assessor</strong><span>Rumo à referência global como assessor de investimentos.</span></a>
-<a class="site-card" href="https://kauesn.github.io/rumo-ao-bilhao/" target="_blank" rel="noopener"><strong>💰 Rumo ao US$ 1 Bilhão</strong><span>Este site: a rota de longo prazo, cauda extrema com proteção e saúde.</span></a>
+<a class="site-card" href="https://kauesn.github.io/evolucao-estudos/" target="_blank" rel="noopener"><strong>📚 NSL — Never Stop Learning</strong><span>Estudos, aulas, treinos e banco de tempo de lazer.</span><span class="go">Abrir site →</span></a>
+<a class="site-card" href="https://kauesn.github.io/kaizen-level-up/" target="_blank" rel="noopener"><strong>🎯 Kaizen Level-Up</strong><span>Metas, organização, finanças e sistema de recompensas.</span><span class="go">Abrir site →</span></a>
+<a class="site-card" href="https://kauesn.github.io/alpha-assessor/" target="_blank" rel="noopener"><strong>📈 Alpha Assessor</strong><span>Rumo à referência global como assessor de investimentos.</span><span class="go">Abrir site →</span></a>
+<a class="site-card" href="https://kauesn.github.io/rumo-ao-bilhao/" target="_blank" rel="noopener"><strong>💰 Rumo ao US$ 1 Bilhão</strong><span>Este site: a rota de longo prazo, cauda extrema com proteção e saúde.</span><span class="go">Abrir site →</span></a>
 </div>
 </section>
 
 <section id="fontes">
-<h2>📖 Fontes e caveats</h2>
+<p class="eyebrow">11 · Transparência</p><h2>📖 Fontes e caveats</h2>
 <div class="card">
 <ul>
 <li>Probabilidades são <strong>estimativas ilustrativas de ordem de grandeza</strong>, calibradas por base rates públicas. Não são previsão nem garantia de resultado.</li>
@@ -417,9 +561,10 @@ footer{margin-top:56px;border-top:1px solid var(--border);padding-top:22px;color
 
 <footer>
 <p><strong>Rumo ao US$ 1 Bilhão</strong> — cauda extrema, cenário otimista, esforço que depende de mim, proteção em crises e saúde como restrição dura.</p>
-<p>Força sem agressividade, ambição sem autodestruição, disciplina sem crueldade consigo mesmo.</p>
+<p class="motto">Força sem agressividade, ambição sem autodestruição, disciplina sem crueldade consigo mesmo.</p>
 </footer>
 </div>
+<button id="to-top" type="button" aria-label="Voltar ao topo">↑</button>
 <script>
 (function(){
 "use strict";
@@ -507,6 +652,49 @@ boxes.forEach(function(box){
   });
 });
 renderProgress();
+
+/* Reveal ao rolar + barras dos gráficos */
+var revealEls=document.querySelectorAll("section,.pillar,.hero-stats .hs");
+if("IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        en.target.classList.add("in");
+        en.target.querySelectorAll(".bar-fill").forEach(function(b){b.style.width=b.getAttribute("data-w")+"%";});
+        io.unobserve(en.target);
+      }
+    });
+  },{threshold:.12});
+  revealEls.forEach(function(el){el.classList.add("reveal");io.observe(el);});
+}else{
+  document.querySelectorAll(".bar-fill").forEach(function(b){b.style.width=b.getAttribute("data-w")+"%";});
+}
+/* Nav ativa conforme a seção visível */
+var pills=Array.prototype.slice.call(document.querySelectorAll("nav a.pill"));
+if("IntersectionObserver" in window&&pills.length){
+  var byId={};
+  pills.forEach(function(a){byId[a.getAttribute("href").slice(1)]=a;});
+  var io2=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting&&byId[en.target.id]){
+        pills.forEach(function(a){a.classList.remove("active");a.removeAttribute("aria-current");});
+        byId[en.target.id].classList.add("active");
+        byId[en.target.id].setAttribute("aria-current","true");
+      }
+    });
+  },{rootMargin:"-35% 0px -55% 0px"});
+  document.querySelectorAll("section[id]").forEach(function(sec){io2.observe(sec);});
+}
+/* Voltar ao topo */
+var toTop=document.getElementById("to-top");
+if(toTop){
+  window.addEventListener("scroll",function(){
+    toTop.classList.toggle("show",window.scrollY>700);
+  },{passive:true});
+  toTop.addEventListener("click",function(){
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+}
 })();
 </script>
 </body>
